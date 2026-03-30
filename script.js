@@ -9,7 +9,7 @@ async function generateQuiz() {
     }
 
     loading.style.display = "block";
-    quizDiv.innerHTML = "";
+    quizDiv.innerHTML =  "";
 
     const response = await fetch("/generate", {
         method: "POST",
